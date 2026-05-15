@@ -1,7 +1,11 @@
 EDA on Titanic and Iris Datasets 
+
 AnalystLab Africa
+
 Bala Ibrahim
+
 Machine learning Intern
+
 Project Overview
 This project is an exploratory analysis of the Titanic dataset.
 
